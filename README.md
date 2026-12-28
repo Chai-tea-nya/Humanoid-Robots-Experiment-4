@@ -18,17 +18,17 @@ The simulation aims to demonstrate fundamental humanoid movements, including wal
 ## Robot Specifications
 The robot will initially consist of the following components:
 
-| Component     | Configuration                  |
-
-| Head and Neck | Neck joints                    |
-| Shoulders     | Left and right shoulder joints |
-| Elbows        | Left and right elbow joints    |
-| Wrists        | Left and right wrist joints    |
-| Hips          | Left and right hip joints      |
-| Knees         | Left and right knee joints     |
-| Ankles        | Left and right ankle joints    |
-| Hands         | Rigid bodies, no finger joints |
-| Feet          | Rigid bodies, no toe joints    |
+| Component | Configuration |
+|---|---|
+| Head and Neck | Neck joints |
+| Shoulders | Left and right shoulder joints |
+| Elbows | Left and right elbow joints |
+| Wrists | Left and right wrist joints |
+| Hips | Left and right hip joints |
+| Knees | Left and right knee joints |
+| Ankles | Left and right ankle joints |
+| Hands | Rigid bodies, no finger joints |
+| Feet | Rigid bodies, no toe joints |
 
 *Exact joint degrees of freedom, dimensions, mass distribution and actuator specifications will be defined during the design phase.*
 
