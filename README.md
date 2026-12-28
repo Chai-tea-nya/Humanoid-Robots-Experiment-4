@@ -1,12 +1,12 @@
 # Humanoid-Robots-Experiment-4
 Simulation of simple humanoid robot moements such as walking, turning and arm movement, using MuJoCo
 
-# Project Overview
+## Project Overview
 This project focuses on the design, modelling and simulation of a humanoid robot using the MuJoCo physics engine.
 The humanoid robot will be developed from scratch, with custom-defined links, joints, physical properties and control algorithms.
 The simulation aims to demonstrate fundamental humanoid movements, including walking, turning and coordinated arm movements.
 
-# Objectives
+## Objectives
 - Design and develop a humanoid robot model from scratch.
 - Define the robot's kinematic and dynamic properties.
 - Implement and test individual joint movements.
@@ -15,7 +15,7 @@ The simulation aims to demonstrate fundamental humanoid movements, including wal
 - Implement turning movements.
 - Develop coordinated upper-body and lower-body movements.
 
-# Robot Specifications
+## Robot Specifications
 The robot will initially consist of the following components:
 
 | Component     | Configuration                  |
@@ -32,14 +32,14 @@ The robot will initially consist of the following components:
 
 *Exact joint degrees of freedom, dimensions, mass distribution and actuator specifications will be defined during the design phase.*
 
-# Technologies Used
+## Technologies Used
 - **MuJoCo 3.11.0** – Physics simulation engine
 - **Python 3.10** – Simulation scripting and control implementation
 - **MJCF** – Robot model description
 - **Git** – Version control
 - **GitHub** – Collaborative development
 
-# Project Structure
+## Project Structure
 ```text
 Humanoid-Robots-Experiment-4/
 │
@@ -54,7 +54,7 @@ Humanoid-Robots-Experiment-4/
 └── docs/
 ```
 
-# Planned Simulation Tasks
+## Planned Simulation Tasks
 1. Humanoid model creation.
 2. Individual joint movement testing.
 3. Standing and stability testing.
@@ -63,7 +63,7 @@ Humanoid-Robots-Experiment-4/
 6. Coordinated arm movements.
 7. Integration of upper-body and lower-body control.
 
-# Development Roadmap
+## Development Roadmap
 - [ ] Environment setup
 - [ ] Humanoid architecture design
 - [ ] MJCF model development
@@ -75,9 +75,9 @@ Humanoid-Robots-Experiment-4/
 - [ ] Arm movement
 - [ ] Complete simulation integration
 
-# Contributors
+## Contributors
 - Chaitanya
 - Anushka
 
-# Repository Status
+## Repository Status
 Currently in the initial development and architecture design phase.
